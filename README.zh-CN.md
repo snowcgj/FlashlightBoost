@@ -10,12 +10,19 @@
 
 即使在 Mod Manager 里搜不到，也可以直接安装。需要 PC 版游戏和装有 OWML 2.16.3 的 [Outer Wilds Mod Manager](https://outerwildsmods.com/mod-manager/)，无需其他 Mod。
 
-1. 退出游戏，通过 Mod Manager 打开 OWML 下的 **Mods** 文件夹。
-2. [下载 **snowcgj.FlashlightBoost.zip**](https://github.com/snowcgj/FlashlightBoost/releases/latest/download/snowcgj.FlashlightBoost.zip)。请跳过 GitHub 自动生成的 Source code 源码包。
-3. 在 **Mods** 下新建 **snowcgj.FlashlightBoost** 文件夹，把压缩包内容解压进去。检查路径末尾是否为 `Mods/snowcgj.FlashlightBoost/manifest.json`，避免多套一层目录。
-4. 如果装过本地原型 **Local.FlashlightBoost**，请先停用它。启用 **Flashlight Boost**，再通过 Mod Manager 启动游戏。
+1. [下载 **snowcgj.FlashlightBoost.zip**](https://github.com/snowcgj/FlashlightBoost/releases/latest/download/snowcgj.FlashlightBoost.zip)。请跳过 GitHub 自动生成的 Source code 源码包。
+2. 退出游戏。在 Windows 上按 **Win + R**，粘贴下面这行路径，按 **回车** 即可打开默认的 Mods 文件夹。
 
-更新时将新版解压到同一目录，保留 `config.json` 即可保留设置。
+   ```text
+   %APPDATA%\OuterWildsModManager\OWML\Mods
+   ```
+
+   如果你自定义了 OWML 的安装位置，找到 **OWML.Launcher.exe**，打开和它同级的 **Mods** 文件夹。
+
+3. 在 **Mods** 里新建 `snowcgj.FlashlightBoost` 文件夹，把压缩包里的文件解压到这里。打开这个文件夹就应该能看到 `manifest.json` 和 `FlashlightBoost.dll`。
+4. 在 Mod Manager 中启用 **Flashlight Boost**，然后启动游戏。
+
+**更新时**，将新版解压到同一文件夹，保留 `config.json` 即可沿用原来的设置。
 
 ## 按键和设置
 

@@ -10,12 +10,19 @@ See farther in Outer Wilds with **2× brightness, 5× range and 1.5× beam angle
 
 You can install this mod even if it does not appear in the Mod Manager catalog. Requires the PC game and [Outer Wilds Mod Manager](https://outerwildsmods.com/mod-manager/) with OWML 2.16.3. No other mods required.
 
-1. Close the game. In Mod Manager, open the **Mods** folder inside OWML.
-2. [Download **snowcgj.FlashlightBoost.zip**](https://github.com/snowcgj/FlashlightBoost/releases/latest/download/snowcgj.FlashlightBoost.zip). Skip the GitHub source code archives.
-3. Create a folder named **snowcgj.FlashlightBoost** inside **Mods** and extract the ZIP into it. Check that the path ends in `Mods/snowcgj.FlashlightBoost/manifest.json`.
-4. Disable **Local.FlashlightBoost** if you used the prototype. Enable **Flashlight Boost** and launch the game through Mod Manager.
+1. [Download **snowcgj.FlashlightBoost.zip**](https://github.com/snowcgj/FlashlightBoost/releases/latest/download/snowcgj.FlashlightBoost.zip). Skip the GitHub source code archives.
+2. Close the game. On Windows, press **Win + R**, paste the following path and press **Enter** to open the default Mods folder.
 
-To update, replace the files in the same folder. Keep your `config.json` to retain settings.
+   ```text
+   %APPDATA%\OuterWildsModManager\OWML\Mods
+   ```
+
+   If you installed OWML elsewhere, open the **Mods** folder next to **OWML.Launcher.exe**.
+
+3. Create a folder named `snowcgj.FlashlightBoost` inside **Mods**. Extract the ZIP contents there. You should see `manifest.json` and `FlashlightBoost.dll` as soon as you open that folder.
+4. Enable **Flashlight Boost** in Mod Manager and launch the game.
+
+**Updating?** Extract the new ZIP into the same folder. Keep `config.json` to preserve your settings.
 
 ## Controls and settings
 
