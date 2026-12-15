@@ -1,16 +1,21 @@
 # Flashlight Boost
 
-[简体中文](README.zh-CN.md) · [Build and release](docs/BUILD.md)
+**[Download the mod (.zip)](https://github.com/snowcgj/FlashlightBoost/releases/latest/download/snowcgj.FlashlightBoost.zip)** · [简体中文](README.zh-CN.md) · [Release notes](https://github.com/snowcgj/FlashlightBoost/releases/latest)
 
-Make the Outer Wilds flashlight brighter, reach farther and cover a wider area. Press **F8** to switch between boosted and original lighting. Use the regular flashlight control to turn the light on or off. No number pad needed.
+See farther in Outer Wilds with **2× brightness, 5× range and 1.5× beam angle** by default. Adjust each separately in the mod settings.
 
-## Installation
+> **F8 toggles boost.** Use your usual flashlight button to switch the light on or off. No number pad needed.
 
-Requires the PC game and [Outer Wilds Mod Manager](https://outerwildsmods.com/mod-manager/) with OWML 2.16.3. The code has no dependency on other mods or DLC.
+## Install directly from GitHub
 
-- Once listed, search for **Flashlight Boost** in Mod Manager, install it and launch through the manager.
-- For manual installation, extract **snowcgj.FlashlightBoost.zip** from a published release into a new `OWML/Mods/snowcgj.FlashlightBoost` folder. The manifest and DLL should sit directly inside it.
-- Disable the local prototype first if installed. The new ID has separate settings.
+You can install this mod even if it does not appear in the Mod Manager catalog. Requires the PC game and [Outer Wilds Mod Manager](https://outerwildsmods.com/mod-manager/) with OWML 2.16.3. No other mods required.
+
+1. Close the game. In Mod Manager, open the **Mods** folder inside OWML.
+2. [Download **snowcgj.FlashlightBoost.zip**](https://github.com/snowcgj/FlashlightBoost/releases/latest/download/snowcgj.FlashlightBoost.zip). Skip the GitHub source code archives.
+3. Create a folder named **snowcgj.FlashlightBoost** inside **Mods** and extract the ZIP into it. Check that the path ends in `Mods/snowcgj.FlashlightBoost/manifest.json`.
+4. Disable **Local.FlashlightBoost** if you used the prototype. Enable **Flashlight Boost** and launch the game through Mod Manager.
+
+To update, replace the files in the same folder. Keep your `config.json` to retain settings.
 
 ## Controls and settings
 
@@ -28,6 +33,6 @@ Boost starts enabled each session. F8 works with the light off and is ignored wh
 - Choose an unused key. The shortcut does not consume input.
 - Avoid simultaneous flashlight boosts, including Cheat and Debug Menu's Numpad 8. They can overwrite each other's settings.
 - Only spotlights change angle, capped at 179°. High values can wash out nearby surfaces. Light-sensitive puzzles may react differently. Switch boost off to restore the original values.
-- Local builds and simulated tests passed. Visuals, controls, loop transitions and compatibility with other mods still need in-game testing.
+- The author reports a successful in-game test. Compatibility with every mod combination and loop transition has not been verified.
 
 Free, unofficial fan project. Outer Wilds belongs to Mobius Digital. Mobius Digital has not endorsed this project. [Fan Content Policy](https://www.mobiusdigitalgames.com/fan-content-policy.html) · [MIT license](LICENSE) · [Third-party notes](docs/BUILD.md#third-party-notes)
