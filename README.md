@@ -6,9 +6,26 @@ See farther in Outer Wilds with **2× brightness, 5× range and 1.5× beam angle
 
 > **F8 toggles boost.** Use your usual flashlight button to switch the light on or off. No number pad needed.
 
-## Install directly from GitHub
+## Install with Mod Manager
 
-You can install this mod even if it does not appear in the Mod Manager catalog. Requires the PC game and [Outer Wilds Mod Manager](https://outerwildsmods.com/mod-manager/) with OWML 2.16.3. No other mods required.
+Flashlight Boost is distributed directly through GitHub. It is not listed in the Mod Manager catalog. You need the PC game and [Outer Wilds Mod Manager](https://outerwildsmods.com/mod-manager/) with OWML 2.16.3. No other mods are required.
+
+1. Close the game. Copy the **entire line** below into your browser’s address bar and press **Enter**.
+
+   ~~~text
+   owmods://install-url/https://github.com/snowcgj/FlashlightBoost/releases/latest/download/snowcgj.FlashlightBoost.zip
+   ~~~
+
+2. Allow the browser to open Mod Manager. In **Install From**, click **Install**.
+3. Enable **Flashlight Boost**, launch the game through Mod Manager and press **F8** to toggle boost.
+
+**If the browser doesn’t open Mod Manager**, open **⋯ → Install From** in the manager. Choose **URL**, paste the ZIP link below and click **Install**.
+
+~~~text
+https://github.com/snowcgj/FlashlightBoost/releases/latest/download/snowcgj.FlashlightBoost.zip
+~~~
+
+## Manual installation on Windows
 
 1. [Download **snowcgj.FlashlightBoost.zip**](https://github.com/snowcgj/FlashlightBoost/releases/latest/download/snowcgj.FlashlightBoost.zip). Skip the GitHub source code archives.
 2. Close the game. On Windows, press **Win + R**, paste the following path and press **Enter** to open the default Mods folder.

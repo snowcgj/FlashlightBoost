@@ -6,9 +6,26 @@
 
 > **按 F8 切换增强与原版效果。** 开灯、关灯仍用游戏原来的按键，无需数字小键盘。
 
-## 从 GitHub 手动安装
+## 推荐用 Mod Manager 安装
 
-即使在 Mod Manager 里搜不到，也可以直接安装。需要 PC 版游戏和装有 OWML 2.16.3 的 [Outer Wilds Mod Manager](https://outerwildsmods.com/mod-manager/)，无需其他 Mod。
+Flashlight Boost 通过 GitHub 直接发布，在 Mod Manager 的列表里搜不到。安装需要 PC 版游戏和装有 OWML 2.16.3 的 [Outer Wilds Mod Manager](https://outerwildsmods.com/mod-manager/)，无需其他 Mod。
+
+1. 退出游戏。复制下面**一整行**，粘贴到浏览器地址栏，按 **回车**。
+
+   ~~~text
+   owmods://install-url/https://github.com/snowcgj/FlashlightBoost/releases/latest/download/snowcgj.FlashlightBoost.zip
+   ~~~
+
+2. 允许浏览器打开 Mod Manager，在弹出的 **Install From** 窗口里点击 **Install**。
+3. 启用 **Flashlight Boost**，通过 Mod Manager 启动游戏，按 **F8** 切换增强效果。
+
+**如果浏览器没有打开 Mod Manager**，在管理器中点击 **⋯ → Install From**，选择 **URL**，粘贴下面的 ZIP 下载地址，再点击 **Install**。
+
+~~~text
+https://github.com/snowcgj/FlashlightBoost/releases/latest/download/snowcgj.FlashlightBoost.zip
+~~~
+
+## Windows 手动安装
 
 1. [下载 **snowcgj.FlashlightBoost.zip**](https://github.com/snowcgj/FlashlightBoost/releases/latest/download/snowcgj.FlashlightBoost.zip)。请跳过 GitHub 自动生成的 Source code 源码包。
 2. 退出游戏。在 Windows 上按 **Win + R**，粘贴下面这行路径，按 **回车** 即可打开默认的 Mods 文件夹。
