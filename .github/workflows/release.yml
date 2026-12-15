@@ -1,0 +1,61 @@
+name: Build and release
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish immediately instead of creating a draft
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - name: Compile, test and verify ZIP
+        shell: pwsh
+        run: ./scripts/Build.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: package
+          path: dist/snowcgj.FlashlightBoost.zip
+          if-no-files-found: error
+  release:
+    needs: build
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency: release
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v5
+        with:
+          name: package
+          path: dist
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PUBLISH: ${{ inputs.publish }}
+        run: |
+          set -euo pipefail
+          zip=dist/snowcgj.FlashlightBoost.zip
+          cmp manifest.json <(unzip -p "$zip" manifest.json)
+          tag="v$(jq -er .version manifest.json)"
+          tags=$(gh api --paginate "repos/$GITHUB_REPOSITORY/tags?per_page=100" --jq '.[].name')
+          releases=$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '.[].tag_name')
+          if grep -Fxq "$tag" <<< "$tags"$'\n'"$releases"; then
+            echo "Version already exists: $tag"
+            exit 1
+          fi
+          args=(--draft)
+          if [[ "$PUBLISH" == true ]]; then args=(); fi
+          gh release create "$tag" "$zip" --target "$GITHUB_SHA" --title "Flashlight Boost $tag" --notes-file docs/RELEASE.md "${args[@]}"

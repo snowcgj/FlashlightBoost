@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "settings": {
+    "亮度 (%)": { "type": "slider", "min": 100, "max": 800, "value": 200 },
+    "照射距离 (%)": { "type": "slider", "min": 100, "max": 1000, "value": 500 },
+    "照射角度 (%)": { "type": "slider", "min": 100, "max": 300, "value": 150 },
+    "增强切换键": {
+      "type": "selector", "value": "F8",
+      "options": ["F8","F9","F10","F11","F12","F1","F2","F3","F4","F5","F6","F7","Home","End","Insert","PageUp","PageDown","A","B","C","D","E","F","G","H","I","J","K","L","M","N","O","P","Q","R","S","T","U","V","W","X","Y","Z"]
+    }
+  }
+}

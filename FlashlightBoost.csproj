@@ -1,0 +1,16 @@
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <OWML>$(MSBuildProjectDirectory)\work\refs\owml</OWML>
+    <Managed>$(MSBuildProjectDirectory)\work\refs\game</Managed>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="FlashlightBoost.cs" />
+    <Reference Include="$(Managed)\mscorlib.dll;$(Managed)\System.dll;$(Managed)\System.Core.dll;$(Managed)\netstandard.dll;$(Managed)\Assembly-CSharp.dll;$(Managed)\UnityEngine.dll;$(Managed)\UnityEngine.CoreModule.dll;$(Managed)\Unity.InputSystem.dll;$(OWML)\OWML.Common.dll;$(OWML)\OWML.ModHelper.dll" />
+    <Content Include="manifest.json;default-config.json" />
+  </ItemGroup>
+  <Target Name="Build">
+    <MakeDir Directories="bin" />
+    <Csc CodePage="65001" Sources="@(Compile)" References="@(Reference)" NoStandardLib="true" NoConfig="true" TargetType="library" Optimize="true" OutputAssembly="bin\FlashlightBoost.dll" />
+    <Copy SourceFiles="@(Content)" DestinationFolder="bin" />
+  </Target>
+</Project>
